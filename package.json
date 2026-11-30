@@ -1,0 +1,9 @@
+{
+  "name": "steam-wishlist-notifier",
+  "version": "1.2.2",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node bot.js", "test": "node --test bot.test.js" },
+  "dependencies": { "discord.js": "14.21.0" }
+}

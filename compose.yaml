@@ -1,0 +1,21 @@
+services:
+  steam-wishlist-notifier:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - wishlist-data:/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"
+volumes:
+  wishlist-data:
